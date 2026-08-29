@@ -1,0 +1,7 @@
+len("Hello")
+print("Hello"[3])
+print(int("123456"))
+print(123+345)
+print(10/2)
+print(123.345)
+print(123_456)
